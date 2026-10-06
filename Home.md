@@ -5,18 +5,22 @@ Moto hidup :
 foto ukuran 1.1 :
 Nama Instagram :
 Link Instagram :
+
 * Nama : Abdurrahman Mardiyanto
 Tanggal lahir:
 Moto hidup :
 foto ukuran 1.1 :
 Nama Instagram :
 Link Instagram :
+
 * Nama : Abhipraya Damas Okta Ardana
-Tanggal lahir:
-Moto hidup :
-foto ukuran 1.1 :
-Nama Instagram :
-Link Instagram :
+Asal : Bojonegoro, Jawa Timur
+Tanggal lahir: 16/10/2008
+Moto hidup : Bertakwa, Disiplin, dan Inovatif dalam berkarya
+Foto : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Members/foto%20teman/WhatsApp%20Image%202025-12-23%20at%2009.47.38%20-%20Abhipraya%20Damas.jpeg?raw=true
+Nama Instagram : @rayfin_cruise
+Link Instagram : https://www.instagram.com/rayfin_cruise/ 
+
 * Nama : Achmad Abdul Fattah
 Tanggal lahir:
 Moto hidup :
