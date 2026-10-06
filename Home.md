@@ -1,3 +1,11 @@
+website angkatan dengan modern, elegan, menarik, interaktif, dan informatif untuk " Anggota Virtu Eterna ", sebuah anggota angkatan  ke 28 di lingkungan SMA pondok pesantren Ar-Rohmah putra Malang pada tahun 2024 - 2027 .Website tersebut memiliki animasi gerakan tersendiri dan tambahkan elemen yang sesuai dengan konten. Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, dan dibuka dengan tulisan basmalah serta tulisaan welcome, 
+buat image slider di bagian home page bagian header dengan image ukuran 16.9 berikut :
+
+https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png?raw=true
+
+logo angkatan dengan ini : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/logo%20veterna%20(1).png?raw=true Tampilkan bagian-bagian berikut di halaman utama:
+1. Seluruh Anggota Veterna
+disediakan kolom pencarian anggota
 
 * Nama : Abdul Aziz Abiyyu
 Tanggal lahir:
@@ -573,3 +581,5 @@ Moto hidup :
 foto ukuran 1.1 :
 Nama Instagram :
 Link Instagram :
+
+Gaya desain: bersih, minimalis, dan berjiwa muda. Gunakan palet warna khas yaitu (biru #233686) dengan animasi halus. Sertakan tombol-tombol ajakan bertindak (CTA) seperti “Hubungi Kami” dan website tersebut disertakan referensi quran dan hadis yang sesuai dengan solidaritas dan pantang menyerah dalam menggapai impian Pada bagian footer sesuaikan dengan desain pada umumnya sebuah website
