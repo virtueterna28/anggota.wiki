@@ -6,7 +6,8 @@ buat image slider di bagian home page bagian header dengan image ukuran 16.9 ber
 
 https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png?raw=true
 
-logo angkatan dengan ini : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/logo%20veterna%20(1).png?raw=true Tampilkan bagian-bagian berikut di halaman utama:
+logo angkatan dengan ini : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/logo%20veterna%20(1).png?raw=true
+ Tampilkan bagian-bagian berikut di halaman utama:
 1. Seluruh Anggota Veterna
 disediakan kolom pencarian anggota
 
